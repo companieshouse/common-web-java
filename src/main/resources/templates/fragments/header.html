@@ -59,10 +59,10 @@
                     </div>
                 </header>
             </th:block>
-            <!--/* The default service name and this section's label are not translated yet, so mark
-                   them as English for screen readers on Welsh pages. Remove once they are translated. */-->
-            <section aria-label="Service information" class="govuk-service-navigation"
-                th:lang="${headerText == null ? 'en' : null}"
+            <!--/* Everything in this section is English: its label, the default service name and the
+                   headerText that services set. Mark it so screen readers read it in English on Welsh
+                   pages. Remove once it is translated. */-->
+            <section aria-label="Service information" class="govuk-service-navigation" lang="en"
                 data-module="govuk-service-navigation">
                 <div class="govuk-width-container">
                     <div class="govuk-service-navigation__container">
