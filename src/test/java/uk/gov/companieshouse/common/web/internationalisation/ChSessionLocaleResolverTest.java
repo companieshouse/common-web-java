@@ -24,7 +24,7 @@ import static org.mockito.Mockito.when;
 import static org.mockito.Mockito.verifyNoInteractions;
 
 @ExtendWith(MockitoExtension.class)
-public class ChSessionLocaleResolverTest {
+class ChSessionLocaleResolverTest {
     @Mock
     private HttpServletResponse mockResponse;
 
@@ -46,7 +46,7 @@ public class ChSessionLocaleResolverTest {
 
 
     @BeforeEach
-    public void setUp() {
+    void setUp() {
         localeResolver = new ChSessionLocaleResolver(sessionProvider, Locale.ENGLISH);
     }
 
